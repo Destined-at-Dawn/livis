@@ -6,7 +6,7 @@
 
 Windows x64 本地应用：导入你主动选择的资料，搜索聊天内容和附件，把需要的上下文接回 Linius 工作台。
 
-[**下载 Linius 0.7.5**](https://github.com/Destined-at-Dawn/livis/releases/tag/v0.7.5) · [**打开下载页**](https://download.yulitongxing.com/#livis) · [使用说明](docs/getting-started.md) · [问题反馈](https://github.com/Destined-at-Dawn/livis/issues)
+[**下载 Linius 0.7.6**](https://github.com/Destined-at-Dawn/livis/releases/tag/v0.7.6) · [**打开下载页**](https://download.yulitongxing.com/#livis) · [使用说明](docs/getting-started.md) · [问题反馈](https://github.com/Destined-at-Dawn/livis/issues)
 
 ![Linius Windows 实际运行画面](docs/assets/livis-windows.png)
 
@@ -16,18 +16,18 @@ Windows x64 本地应用：导入你主动选择的资料，搜索聊天内容�
 
 ## 当前版本
 
-Linius 0.7.5 是稳定版，提供 Windows x64 安装包和便携包，可以直接覆盖安装 0.7.5，聊天记录、设置和授权都会保留。Linius 是 Livis 的新名字，数据目录和更新通道沿用原来的位置。这一版修复了 Agent 页面窗口无法拖动的问题，并修复了关闭窗口报错、右键菜单闪退和部分页面打不开等问题。
+Linius 0.7.6 是稳定版，提供 Windows x64 安装包和便携包，可以直接覆盖安装 0.7.5，聊天记录、设置和授权都会保留。Linius 是 Livis 的新名字，数据目录和更新通道沿用原来的位置。这一版新增人脉页（完整群名单、跨群去重、进群来源和人物主页）与存根记账账单导入。
 
 安装包 SHA-256
 
-`9d85d0b77963834314a93ce490b6237cc804fcf719a26b1690abb906207d3df8`
+`bdc055ac052c0c14d26b5c01d0c4ff9e0c8a9f9b215e6b5da84416e8ecab334f`
 
 便携包 SHA-256
 
-`e4c9228bf4b3bd71e0e75c61f342e7571a97e17a8d4eba8ac552458b8d6fabe6`
+`658608603b5ebcdff59e5d37e754bca0597cbc6c64c35884146e4e463e148ff7`
 
-- [安装包与校验材料](downloads/0.7.5/)
-- [GitHub Release 下载](https://github.com/Destined-at-Dawn/livis/releases/tag/v0.7.5)
+- [安装包与校验材料](downloads/0.7.6/)
+- [GitHub Release 下载](https://github.com/Destined-at-Dawn/livis/releases/tag/v0.7.6)
 
 ## 下载后能做什么
 
@@ -39,8 +39,8 @@ Linius 0.7.5 是稳定版，提供 Windows x64 安装包和便携包，可以直
 
 ## 三步开始
 
-1. 从 [GitHub Release](https://github.com/Destined-at-Dawn/livis/releases/tag/v0.7.5) 或[官方下载页](https://download.yulitongxing.com/#livis)取得安装包。
-2. 用 `Get-FileHash .\Linius-Setup-0.7.5-x64.exe -Algorithm SHA256` 核对 SHA-256，再运行安装程序。
+1. 从 [GitHub Release](https://github.com/Destined-at-Dawn/livis/releases/tag/v0.7.6) 或[官方下载页](https://download.yulitongxing.com/#livis)取得安装包。
+2. 用 `Get-FileHash .\Linius-Setup-0.7.6-x64.exe -Algorithm SHA256` 核对 SHA-256，再运行安装程序。
 3. 启动 Linius，选择本机资料位置，导入主动选择的资料；需要额外能力时再导入已签名付费插件。
 
 ## 示例文件
