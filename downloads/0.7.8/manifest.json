@@ -1,0 +1,22 @@
+{
+  "version": "0.7.8",
+  "product": "Linius",
+  "repository_role": "public-download-metadata-only",
+  "closed_source": true,
+  "assets": {
+    "setup": "Linius-Setup-0.7.8-x64.exe",
+    "setup_size": 263007814,
+    "setup_sha256": "287131cc7cde01bc60d7726c44a8e25f91e3c75684131c702acc1220e2d7a1b7",
+    "portable": "Linius-Portable-0.7.8-win-x64.zip",
+    "portable_size": 352809688,
+    "portable_sha256": "ff72bf53075abfe59d5b4de2c722b6c72392c100d220632c59235b063534c6a7"
+  },
+  "excluded": [
+    "core_source",
+    "paid_plugin_implementation",
+    "license_service",
+    "keys",
+    "cookies",
+    "user_data"
+  ]
+}
